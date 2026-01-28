@@ -1,0 +1,9 @@
+# VieNeu TTS Server - Core Dependencies
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+numpy>=1.24.0
+vieneu>=0.1.0
+
+# Optional: For better performance
+# python-multipart  # For file uploads if needed in future
